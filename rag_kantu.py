@@ -116,11 +116,38 @@ if __name__ == "__main__":
     g = Graph()
     g.parse("kantu_kb.ttl", format="turtle")
 
-    questions = [
+    default_questions = [
         "¿Qué destino tiene la calificación promedio más baja en las reseñas?",
         "¿Cuántos paquetes tienen menos de 5 cupos en la próxima salida?",
         "¿Qué paquetes recibieron reseñas con calificación 1 o 2 de viajeros de Chile?",
     ]
 
-    for q in questions:
-        print(answer_question(g, q))
+    while True:
+        print("\n=== Asistente RAG Determinista — Viajes Kantu ===")
+        print("1. Responder las 3 preguntas por defecto")
+        print("2. Ingresar una pregunta personalizada")
+        print("3. Salir")
+
+        option = input("\nElige una opción (1-3): ").strip()
+
+        if option == "1":
+            print()
+            for q in default_questions:
+                print(answer_question(g, q))
+        elif option == "2":
+            user_q = input("\nEscribe tu pregunta: ").strip()
+            if not user_q:
+                continue
+            try:
+                print("\n" + answer_question(g, user_q))
+            except ValueError as e:
+                print(f"\n[Error] {e}")
+                print("Ejemplos soportados:")
+                print(" - ¿Qué destino tiene la calificación promedio más alta en las reseñas?")
+                print(" - ¿Cuántos paquetes tienen más de 10 cupos en la próxima salida?")
+                print(" - ¿Qué paquetes recibieron reseñas con calificación 5 de viajeros de Peru?")
+        elif option == "3":
+            print("Saliendo del asistente.")
+            break
+        else:
+            print("Opción no válida. Elige 1, 2 o 3.")

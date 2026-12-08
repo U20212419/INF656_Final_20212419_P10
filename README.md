@@ -48,3 +48,8 @@ python build_graph.py
 ```bash
 python rag_kantu.py
 ```
+
+El menú interactivo permite:
+* **Opción 1:** Responder automáticamente las 3 preguntas por defecto del caso.
+* **Opción 2:** Ingresar preguntas personalizadas compatibles con los 3 *intents* parametrizados (calificación promedio por destino, disponibilidad de cupos y paquetes por calificación y país de origen).
+* **Opción 3:** Salir del asistente.
