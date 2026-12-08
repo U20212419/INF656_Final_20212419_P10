@@ -1,4 +1,5 @@
 import re
+import unicodedata
 from typing import Any, Dict, Tuple
 from rdflib import Graph
 
@@ -47,9 +48,14 @@ TEMPLATES = {
         """.strip(),
 }
 
+def remove_accents(text: str) -> str:
+    """Elimina tildes y diacríticos (ej. 'Perú' -> 'Peru', 'España' -> 'Espana')."""
+    normalized = unicodedata.normalize("NFKD", text)
+    return "".join(c for c in normalized if not unicodedata.combining(c))
+
 def detect_intent_and_params(question: str) -> Tuple[str, Dict[str, Any]]:
     """Clasifica la pregunta de forma determinista en un intent y extrae sus parámetros."""
-    q = question.lower()
+    q = remove_accents(question.lower())
 
     # Intent 1: Destino con la calificación promedio más baja o más alta
     if "destino" in q and "promedio" in q:
@@ -67,7 +73,7 @@ def detect_intent_and_params(question: str) -> Tuple[str, Dict[str, Any]]:
         if not match:
             raise ValueError("No se especificó un número de cupos en la pregunta.")
         threshold = int(match.group(1))
-        operator = ">" if "más de" in q or "mayor" in q else "<"
+        operator = ">" if "mas de" in q or "mayor" in q else "<"
         return "paquetes_por_cupos", {"operator": operator, "threshold": threshold}
 
     # Intent 3: Paquetes filtrados por calificación(es) y país de origen del viajero
@@ -76,9 +82,10 @@ def detect_intent_and_params(question: str) -> Tuple[str, Dict[str, Any]]:
         pais_match = re.search(r"viajeros de ([a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+?)[\?\.\!]*$", question, re.IGNORECASE)
         if not ratings or not pais_match:
             raise ValueError("Faltan las calificaciones (1-5) o el país de origen en la pregunta.")
+        pais_normalizado = remove_accents(pais_match.group(1).strip())
         return "paquetes_por_calificacion_y_pais", {
             "calificaciones": ", ".join(ratings),
-            "pais": pais_match.group(1).strip(),
+            "pais": pais_normalizado,
         }
 
     raise ValueError(f"Intent no soportado para la pregunta: {question}")
@@ -145,7 +152,7 @@ if __name__ == "__main__":
                 print("Ejemplos soportados:")
                 print(" - ¿Qué destino tiene la calificación promedio más alta en las reseñas?")
                 print(" - ¿Cuántos paquetes tienen más de 10 cupos en la próxima salida?")
-                print(" - ¿Qué paquetes recibieron reseñas con calificación 5 de viajeros de Peru?")
+                print(" - ¿Qué paquetes recibieron reseñas con calificación 5 de viajeros de Perú?")
         elif option == "3":
             print("Saliendo del asistente.")
             break
