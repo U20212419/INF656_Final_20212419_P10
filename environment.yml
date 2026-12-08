@@ -1,0 +1,10 @@
+name: INF656_Final
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pandas=2.2.3
+  - pip
+  - pip:
+      - rdflib==7.1.3

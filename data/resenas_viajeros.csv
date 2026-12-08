@@ -1,0 +1,152 @@
+id,reserva_id,cliente_id,cliente_nombre_completo,cliente_email,cliente_pais,paquete_codigo,calificacion,fecha,texto
+1001,5003,20,Sofía Morales Torres,sofi.morales20@correo.example,Peru,PK-023,3,2024-01-02,Todo salió según lo previsto en Ayacucho: traslados puntuales y buen hotel. Ya habíamos viajado antes con ellos.
+1002,5003,109,José Chávez Quispe,jose.chavez109@correo.example,Mexico,PK-023,5,2024-01-04,"La excursión en Ayacucho fue la mejor parte del viaje, grupos pequeños y bien organizados."
+1003,5012,99,José Salazar Mendoza,jose.salazar99@correo.example,Peru,PK-021,2,2024-01-07,Se perdió una maleta durante el traslado interno en Lima y la recuperamos dos días después. Viajé sola por primera vez.
+1004,5021,5,Carlos Rojas Díaz,carl.rojas5@correo.example,Peru,PK-007,4,2024-01-08,Repetiría con la agencia: puntualidad en Puno y precios justos. Viajamos en pareja.
+1005,5024,77,Carlos Rojas Navarro,carl.rojas77@correo.example,Peru,PK-008,5,2024-01-16,Repetiría con la agencia: puntualidad en Puno y precios justos. Lo compramos en una oferta del sitio web.
+1006,5027,24,Paula Salazar Rojas,paul.salazar24@correo.example,Peru,PK-015,3,2024-01-23,El guía en Áncash fue muy puntual y explicó todo con paciencia.
+1007,5030,93,Diego Paredes Flores,dieg.paredes93@correo.example,Chile,PK-017,4,2024-01-24,Repetiría con la agencia: puntualidad en La Libertad y precios justos. Fue nuestro primer viaje con la agencia.
+1008,5037,47,José Herrera Rojas,jose.herrera47@correo.example,Mexico,PK-021,5,2024-02-16,"La excursión en Lima fue la mejor parte del viaje, grupos pequeños y bien organizados."
+1009,5041,57,Jorge Rojas Morales,jorg.rojas57@correo.example,Espana,PK-014,3,2024-03-06,El bus turístico hacia Madre de Dios se canceló y la agencia tardó un día entero en reprogramar el itinerario.
+1010,5049,30,Martín Ramos Morales,mart.ramos30@correo.example,Peru,PK-023,5,2024-03-15,Nos ayudaron a cambiar la fecha del viaje a Ayacucho sin costo adicional. Viajamos por nuestro aniversario.
+1011,5054,104,Valeria Quispe Vargas,vale.quispe104@correo.example,Peru,PK-023,5,2024-03-16,Viajamos en familia a Ayacucho y los niños disfrutaron todas las actividades. Viajé con mis padres.
+1012,5058,48,Jorge Gómez Salazar,jorg.gomez48@correo.example,Peru,PK-018,5,2024-03-21,Nos ayudaron a cambiar la fecha del viaje a Piura sin costo adicional. Compramos el paquete desde el celular.
+1013,5066,60,Ricardo Salazar Castillo,rica.salazar60@correo.example,Argentina,PK-014,1,2024-03-24,Se perdió una maleta durante el traslado interno en Madre de Dios y la recuperamos dos días después. Lo compramos en una oferta del sitio web.
+1014,5073,65,Gabriela Navarro Flores,gabr.navarro65@correo.example,Chile,PK-021,2,2024-04-03,La van del tour en Lima se averió en la carretera y esperamos tres horas un reemplazo. Compramos el paquete desde el celular.
+1015,5076,105,Luis Rivas Gómez,luis.rivas105@correo.example,Peru,PK-017,2,2024-04-09,"Nos asignaron en La Libertad un hotel distinto al contratado, con habitaciones mucho más pequeñas. Viajé sola por primera vez."
+1016,5076,78,Paula Gómez Torres,paul.gomez78@correo.example,Chile,PK-017,5,2024-04-15,"Muy buena coordinación de la agencia en La Libertad, respondían rápido por WhatsApp."
+1017,5076,33,Ana Paredes Ramos,ana.paredes33@correo.example,Espana,PK-017,2,2024-04-30,El bus turístico a La Libertad salió tres horas tarde y se acortaron todas las visitas del día. Lo compramos en una oferta del sitio web.
+1018,5076,62,Sofía Gómez Morales,sofi.gomez62@correo.example,Chile,PK-017,3,2024-05-17,La van del tour en La Libertad se averió en la carretera y esperamos tres horas un reemplazo. Lo compramos en una oferta del sitio web.
+1019,5085,14,Sebastián Ramos Navarro,seba.ramos14@correo.example,Peru,PK-017,5,2024-05-19,Todo salió perfecto en La Libertad: el traslado nos esperaba y el hotel era tal cual las fotos. Compramos el paquete desde el celular.
+1020,5094,109,José Chávez Quispe,jose.chavez109@correo.example,Mexico,PK-014,3,2024-05-21,"El vehículo de Madre de Dios estaba sucio, sin cinturones de seguridad y con el aire acondicionado malogrado. Fuimos en temporada alta."
+1021,5094,11,Jorge Vargas Díaz,jorg.vargas11@correo.example,Peru,PK-014,2,2024-05-22,En Madre de Dios el bote iba lleno por encima de su capacidad y no había chalecos para todos. Viajamos por nuestro aniversario.
+1022,5099,58,Carlos Flores Navarro,carl.flores58@correo.example,Peru,PK-012,5,2024-05-28,"Muy buena coordinación de la agencia en Loreto, respondían rápido por WhatsApp."
+1023,5102,107,Valeria Chávez Ortiz,vale.chavez107@correo.example,Peru,PK-018,2,2024-05-29,La factura llegó con datos incorrectos y tuve que pedir la corrección tres veces. Viajamos en pareja.
+1024,5106,105,Luis Rivas Gómez,luis.rivas105@correo.example,Peru,PK-005,1,2024-06-03,Me cobraron dos veces la reserva a Arequipa; el reembolso tardó más de diez días. Viajamos por nuestro aniversario.
+1025,5112,4,Camila Torres Castillo,cami.torres4@correo.example,Chile,PK-005,5,2024-07-09,Las recomendaciones de restaurantes en Arequipa fueron un gran acierto. Lo compramos en una oferta del sitio web.
+1026,5119,65,Gabriela Navarro Flores,gabr.navarro65@correo.example,Chile,PK-015,5,2024-07-14,Las recomendaciones de restaurantes en Áncash fueron un gran acierto. Fue nuestro primer viaje con la agencia.
+1027,5126,11,Jorge Vargas Díaz,jorg.vargas11@correo.example,Peru,PK-009,3,2024-07-31,El bus turístico hacia Ica se canceló y la agencia tardó un día entero en reprogramar el itinerario. Viajamos por nuestro aniversario.
+1028,5127,41,Rosa Silva Díaz,rosa.silva41@correo.example,Chile,PK-008,1,2024-08-21,Nadie nos recogió para la visita guiada en Puno; la agencia dijo que el guía estaba enfermo. Viajé con mis padres.
+1029,5133,102,Valeria Gómez Rojas,vale.gomez102@correo.example,Peru,PK-009,1,2024-08-25,"El vehículo de Ica estaba sucio, sin cinturones de seguridad y con el aire acondicionado malogrado. Compramos el paquete desde el celular."
+1030,5133,5,Carlos Rojas Díaz,carl.rojas5@correo.example,Peru,PK-009,4,2024-08-31,Las recomendaciones de restaurantes en Ica fueron un gran acierto. Lo compramos en una oferta del sitio web.
+1031,5141,90,Carlos Rojas Torres,carl.rojas90@correo.example,Espana,PK-018,2,2024-09-07,La van del tour en Piura se averió en la carretera y esperamos tres horas un reemplazo. Lo compramos en una oferta del sitio web.
+1032,5149,58,Carlos Flores Navarro,carl.flores58@correo.example,Peru,PK-019,5,2024-09-11,"La excursión en Amazonas fue la mejor parte del viaje, grupos pequeños y bien organizados."
+1033,5151,3,María Ramos Chávez,mari.ramos3@correo.example,Chile,PK-003,3,2024-10-02,El bus turístico a Cusco salió tres horas tarde y se acortaron todas las visitas del día. Era un viaje de fin de semana largo.
+1034,5154,71,Sebastián Flores Rojas,seba.flores71@correo.example,Argentina,PK-013,3,2024-10-02,El guía en Loreto fue muy puntual y explicó todo con paciencia.
+1035,5163,55,Rosa Navarro Morales,rosa.navarro55@correo.example,Peru,PK-017,5,2024-10-11,El hotel en La Libertad superó lo que esperábamos y el desayuno fue muy completo.
+1036,5163,37,Lucía Rojas Salazar,luci.rojas37@correo.example,Peru,PK-017,2,2024-10-12,"Los impuestos y tasas aparecieron recién al final del pago, eso no me gustó. Viajé con mis padres."
+1037,5165,7,Daniela Navarro Vargas,dani.navarro7@correo.example,Argentina,PK-016,1,2024-10-21,Perdimos la conexión en Áncash porque los boletos de bus estaban con la fecha equivocada.
+1038,5173,9,Gabriela Castillo Rojas,gabr.castillo9@correo.example,Peru,PK-022,2,2024-11-01,El cupón de descuento no se aplicó en el checkout y soporte no me dio una respuesta clara. Fuimos en temporada alta.
+1039,5173,64,Rosa Silva Castillo,rosa.silva64@correo.example,Peru,PK-022,3,2024-12-02,"El viaje a Pasco cumplió lo básico, ni mejor ni peor que otras agencias."
+1040,5174,81,Sebastián Ortiz Quispe,seba.ortiz81@correo.example,Espana,PK-002,4,2024-12-11,"Excelente experiencia en Cusco, el guía conocía muchísimo de historia y fue muy puntual. Fuimos en temporada alta."
+1041,5178,92,Ana Chávez Torres,ana.chavez92@correo.example,Peru,PK-018,5,2024-12-13,Recomiendo el paquete a Piura; la organización fue impecable de principio a fin. Fue nuestro primer viaje con la agencia.
+1042,5178,55,Rosa Navarro Morales,rosa.navarro55@correo.example,Peru,PK-018,3,2024-12-17,El paquete a Piura me pareció caro para lo que incluía; esperaba más comidas incluidas. Fuimos en temporada alta.
+1043,5178,46,Natalia Flores Mendoza,nata.flores46@correo.example,Peru,PK-018,2,2024-12-18,La atención por WhatsApp tardó demasiado en responder mis dudas antes de viajar a Piura. Era un viaje de fin de semana largo.
+1044,5185,24,Paula Salazar Rojas,paul.salazar24@correo.example,Peru,PK-003,5,2024-12-19,Las recomendaciones de restaurantes en Cusco fueron un gran acierto. Fuimos en temporada alta.
+1045,5187,68,Paula Rojas Ramos,paul.rojas68@correo.example,Peru,PK-014,3,2024-12-21,Reprogramaron el vuelo interno a Madre de Dios y no nos avisaron hasta llegar al aeropuerto. Viajé con mis padres.
+1046,5189,68,Paula Rojas Ramos,paul.rojas68@correo.example,Peru,PK-017,2,2024-12-24,La excursión en La Libertad estaba sobrevendida y tuvimos que esperar al siguiente grupo. Viajé con mis padres.
+1047,5198,71,Sebastián Flores Rojas,seba.flores71@correo.example,Argentina,PK-016,2,2025-01-10,La excursión en Áncash estaba sobrevendida y tuvimos que esperar al siguiente grupo.
+1048,5198,61,José Ramos Díaz,jose.ramos61@correo.example,Peru,PK-016,5,2025-01-13,Viajamos en familia a Áncash y los niños disfrutaron todas las actividades. Viajé con mis padres.
+1049,5198,50,Ricardo Mendoza Salazar,rica.mendoza50@correo.example,Argentina,PK-016,5,2025-01-15,Repetiría con la agencia: puntualidad en Áncash y precios justos. Lo compramos en una oferta del sitio web.
+1050,5203,96,Luis Ramos Chávez,luis.ramos96@correo.example,Peru,PK-003,2,2025-01-21,Había más pasajeros que asientos en la van de Cusco; viajamos parados parte del camino. Fue nuestro primer viaje con la agencia.
+1051,5203,101,Jorge Quispe Castillo,jorg.quispe101@correo.example,Argentina,PK-003,5,2025-01-21,Nos ayudaron a cambiar la fecha del viaje a Cusco sin costo adicional. Viajé sola por primera vez.
+1052,5203,31,Camila Ortiz Ramos,cami.ortiz31@correo.example,Mexico,PK-003,5,2025-01-23,"Excelente experiencia en Cusco, el guía conocía muchísimo de historia y fue muy puntual. Viajé con mis padres."
+1053,5205,99,José Salazar Mendoza,jose.salazar99@correo.example,Peru,PK-006,1,2025-01-26,Había más pasajeros que asientos en la van de Arequipa; viajamos parados parte del camino. Compramos el paquete desde el celular.
+1054,5211,18,Sofía Gómez Rojas,sofi.gomez18@correo.example,Peru,PK-015,3,2025-02-05,El guía en Áncash fue muy puntual y explicó todo con paciencia.
+1055,5211,70,Carlos Rivas Mendoza,carl.rivas70@correo.example,Estados Unidos,PK-015,5,2025-02-06,"La excursión en Áncash fue la mejor parte del viaje, grupos pequeños y bien organizados. Viajé sola por primera vez."
+1056,5214,107,Valeria Chávez Ortiz,vale.chavez107@correo.example,Peru,PK-017,4,2025-02-16,Las recomendaciones de restaurantes en La Libertad fueron un gran acierto. Lo compramos en una oferta del sitio web.
+1057,5222,90,Carlos Rojas Torres,carl.rojas90@correo.example,Espana,PK-002,5,2025-02-21,Todo salió perfecto en Cusco: el traslado nos esperaba y el hotel era tal cual las fotos. Fuimos en temporada alta.
+1058,5225,104,Valeria Quispe Vargas,vale.quispe104@correo.example,Peru,PK-017,1,2025-02-24,El guía del tour en La Libertad nunca se presentó y perdimos la excursión del primer día. Viajé sola por primera vez.
+1059,5225,92,Ana Chávez Torres,ana.chavez92@correo.example,Peru,PK-017,1,2025-03-03,La factura llegó con datos incorrectos y tuve que pedir la corrección tres veces. Lo reservamos con un mes de anticipación.
+1060,5233,5,Carlos Rojas Díaz,carl.rojas5@correo.example,Peru,PK-004,4,2025-03-08,Viajamos en familia a Cusco y los niños disfrutaron todas las actividades.
+1061,5234,102,Valeria Gómez Rojas,vale.gomez102@correo.example,Peru,PK-005,1,2025-03-17,La reserva del hotel en Arequipa no existía y nos reubicaron lejos del centro a medianoche. Viajé con mis padres.
+1062,5234,6,Andrés Paredes Gómez,andr.paredes6@correo.example,Peru,PK-005,5,2025-03-19,"Excelente experiencia en Arequipa, el guía conocía muchísimo de historia y fue muy puntual. Viajé sola por primera vez."
+1063,5239,66,José Flores Rivas,jose.flores66@correo.example,Colombia,PK-009,2,2025-03-20,En Ica el bote iba lleno por encima de su capacidad y no había chalecos para todos.
+1064,5248,61,José Ramos Díaz,jose.ramos61@correo.example,Peru,PK-018,3,2025-03-23,El bus turístico hacia Piura se canceló y la agencia tardó un día entero en reprogramar el itinerario.
+1065,5252,37,Lucía Rojas Salazar,luci.rojas37@correo.example,Peru,PK-014,1,2025-04-09,Esperamos el transfer en el aeropuerto de Madre de Dios más de una hora; el conductor apareció sin disculparse. Ya habíamos viajado antes con ellos.
+1066,5253,84,Camila Silva Castillo,cami.silva84@correo.example,Chile,PK-010,4,2025-04-29,"Excelente experiencia en Ica, el guía conocía muchísimo de historia y fue muy puntual."
+1067,5255,103,Andrés Ortiz Díaz,andr.ortiz103@correo.example,Espana,PK-022,4,2025-05-03,"El viaje a Pasco cumplió lo básico, ni mejor ni peor que otras agencias. Viajé sola por primera vez."
+1068,5262,96,Luis Ramos Chávez,luis.ramos96@correo.example,Peru,PK-023,4,2025-05-16,Nos ayudaron a cambiar la fecha del viaje a Ayacucho sin costo adicional. Viajamos en pareja.
+1069,5269,44,María Rivas Navarro,mari.rivas44@correo.example,Peru,PK-020,5,2025-05-17,Viajamos en familia a Lima y los niños disfrutaron todas las actividades. Viajé sola por primera vez.
+1070,5277,89,Fernando Chávez Navarro,fern.chavez89@correo.example,Peru,PK-015,3,2025-05-19,"El vehículo de Áncash estaba sucio, sin cinturones de seguridad y con el aire acondicionado malogrado."
+1071,5286,35,María Vargas Paredes,mari.vargas35@correo.example,Chile,PK-023,3,2025-05-28,Buen paquete a Ayacucho en general; algunas comidas incluidas eran sencillas. Ya habíamos viajado antes con ellos.
+1072,5293,11,Jorge Vargas Díaz,jorg.vargas11@correo.example,Peru,PK-013,5,2025-05-28,Todo salió perfecto en Loreto: el traslado nos esperaba y el hotel era tal cual las fotos. Viajamos en pareja.
+1073,5296,70,Carlos Rivas Mendoza,carl.rivas70@correo.example,Estados Unidos,PK-019,5,2025-05-29,Nos ayudaron a cambiar la fecha del viaje a Amazonas sin costo adicional.
+1074,5298,11,Jorge Vargas Díaz,jorg.vargas11@correo.example,Peru,PK-014,5,2025-05-31,"Muy buena coordinación de la agencia en Madre de Dios, respondían rápido por WhatsApp."
+1075,5303,40,Sebastián Chávez Castillo,seba.chavez40@correo.example,Espana,PK-019,2,2025-06-03,El traslado del aeropuerto al hotel en Amazonas llegó casi dos horas tarde y nadie nos avisó. Fue nuestro primer viaje con la agencia.
+1076,5310,22,Camila Rivas Chávez,cami.rivas22@correo.example,Estados Unidos,PK-022,4,2025-06-10,Repetiría con la agencia: puntualidad en Pasco y precios justos. Compramos el paquete desde el celular.
+1077,5316,58,Carlos Flores Navarro,carl.flores58@correo.example,Peru,PK-012,5,2025-06-23,Todo salió perfecto en Loreto: el traslado nos esperaba y el hotel era tal cual las fotos. Compramos el paquete desde el celular.
+1078,5316,46,Natalia Flores Mendoza,nata.flores46@correo.example,Peru,PK-012,5,2025-06-23,Todo salió perfecto en Loreto: el traslado nos esperaba y el hotel era tal cual las fotos. Lo reservamos con un mes de anticipación.
+1079,5323,36,Jorge Flores Mendoza,jorg.flores36@correo.example,Estados Unidos,PK-012,1,2025-06-27,Durante el traslado en Loreto nos dañaron el equipaje y nadie se hizo responsable.
+1080,5324,10,Javier Mendoza Silva,javi.mendoza10@correo.example,Peru,PK-016,4,2025-07-16,El hotel en Áncash superó lo que esperábamos y el desayuno fue muy completo. Lo reservamos con un mes de anticipación.
+1081,5331,47,José Herrera Rojas,jose.herrera47@correo.example,Mexico,PK-014,4,2025-08-01,Las recomendaciones de restaurantes en Madre de Dios fueron un gran acierto. Lo compramos en una oferta del sitio web.
+1082,5334,4,Camila Torres Castillo,cami.torres4@correo.example,Chile,PK-011,2,2025-08-18,La página de pagos se colgó dos veces antes de confirmar la reserva del paquete a Ica. Lo compramos en una oferta del sitio web.
+1083,5334,78,Paula Gómez Torres,paul.gomez78@correo.example,Chile,PK-011,3,2025-08-24,La van del tour en Ica se averió en la carretera y esperamos tres horas un reemplazo. Viajamos por nuestro aniversario.
+1084,5342,5,Carlos Rojas Díaz,carl.rojas5@correo.example,Peru,PK-013,5,2025-08-31,Nos ayudaron a cambiar la fecha del viaje a Loreto sin costo adicional.
+1085,5342,31,Camila Ortiz Ramos,cami.ortiz31@correo.example,Mexico,PK-013,2,2025-09-02,El cupón de descuento no se aplicó en el checkout y soporte no me dio una respuesta clara. Viajamos en pareja.
+1086,5348,47,José Herrera Rojas,jose.herrera47@correo.example,Mexico,PK-018,3,2025-09-06,Reprogramaron el vuelo interno a Piura y no nos avisaron hasta llegar al aeropuerto. Lo reservamos con un mes de anticipación.
+1087,5349,78,Paula Gómez Torres,paul.gomez78@correo.example,Chile,PK-005,3,2025-09-18,Buen paquete a Arequipa en general; algunas comidas incluidas eran sencillas. Lo compramos en una oferta del sitio web.
+1088,5349,58,Carlos Flores Navarro,carl.flores58@correo.example,Peru,PK-005,3,2025-09-23,El itinerario de Arequipa era correcto aunque bastante apretado. Éramos un grupo de cuatro amigos.
+1089,5355,57,Jorge Rojas Morales,jorg.rojas57@correo.example,Espana,PK-017,2,2025-09-24,Perdimos la conexión en La Libertad porque los boletos de bus estaban con la fecha equivocada. Viajé con mis padres.
+1090,5358,68,Paula Rojas Ramos,paul.rojas68@correo.example,Peru,PK-020,2,2025-10-08,La movilidad de recojo en Lima nunca llegó a la hora indicada y tuvimos que tomar un taxi por nuestra cuenta. Lo reservamos con un mes de anticipación.
+1091,5364,84,Camila Silva Castillo,cami.silva84@correo.example,Chile,PK-007,5,2025-10-27,El hotel en Puno superó lo que esperábamos y el desayuno fue muy completo. Fuimos en temporada alta.
+1092,5366,4,Camila Torres Castillo,cami.torres4@correo.example,Chile,PK-017,5,2025-10-27,"Muy buena coordinación de la agencia en La Libertad, respondían rápido por WhatsApp. Viajé sola por primera vez."
+1093,5374,67,Paula Ortiz Ramos,paul.ortiz67@correo.example,Peru,PK-022,5,2025-11-02,Las recomendaciones de restaurantes en Pasco fueron un gran acierto.
+1094,5383,16,Natalia Navarro Mendoza,nata.navarro16@correo.example,Chile,PK-021,2,2025-11-10,El guía asignado en Lima no llegó y nos unieron a otro grupo en un idioma que no entendíamos.
+1095,5388,91,José Paredes Rivas,jose.paredes91@correo.example,Espana,PK-014,4,2025-11-13,Viajamos en familia a Madre de Dios y los niños disfrutaron todas las actividades.
+1096,5393,89,Fernando Chávez Navarro,fern.chavez89@correo.example,Peru,PK-023,5,2025-11-15,"Muy buena coordinación de la agencia en Ayacucho, respondían rápido por WhatsApp. Era un viaje de fin de semana largo."
+1097,5401,26,Sebastián Rojas Díaz,seba.rojas26@correo.example,Argentina,PK-020,5,2025-11-16,El hotel en Lima superó lo que esperábamos y el desayuno fue muy completo. Lo reservamos con un mes de anticipación.
+1098,5401,110,Fernando Castillo Paredes,fern.castillo110@correo.example,Argentina,PK-020,4,2025-11-28,"La excursión en Lima fue la mejor parte del viaje, grupos pequeños y bien organizados."
+1099,5401,23,Sofía Paredes Mendoza,sofi.paredes23@correo.example,Peru,PK-020,2,2025-12-02,El recojo en el hotel de Lima se retrasó tanto que casi perdemos el vuelo de regreso. Fuimos en temporada alta.
+1100,5409,12,Daniela Paredes Ramos,dani.paredes12@correo.example,Chile,PK-019,4,2025-12-02,Viajamos en familia a Amazonas y los niños disfrutaron todas las actividades. Lo compramos en una oferta del sitio web.
+1101,5415,86,Camila Flores Rojas,cami.flores86@correo.example,Argentina,PK-017,1,2025-12-04,Al llegar a La Libertad nos cambiaron el hotel por uno de menor categoría sin previo aviso. Lo compramos en una oferta del sitio web.
+1102,5417,71,Sebastián Flores Rojas,seba.flores71@correo.example,Argentina,PK-014,3,2025-12-24,Todo salió según lo previsto en Madre de Dios: traslados puntuales y buen hotel. Viajamos por nuestro aniversario.
+1103,5422,109,José Chávez Quispe,jose.chavez109@correo.example,Mexico,PK-012,3,2025-12-26,"El viaje a Loreto cumplió lo básico, ni mejor ni peor que otras agencias. Lo compramos en una oferta del sitio web."
+1104,5422,91,José Paredes Rivas,jose.paredes91@correo.example,Espana,PK-012,5,2026-01-11,El hotel en Loreto superó lo que esperábamos y el desayuno fue muy completo. Viajé sola por primera vez.
+1105,5425,102,Valeria Gómez Rojas,vale.gomez102@correo.example,Peru,PK-017,5,2026-01-17,"Excelente experiencia en La Libertad, el guía conocía muchísimo de historia y fue muy puntual."
+1106,5429,16,Natalia Navarro Mendoza,nata.navarro16@correo.example,Chile,PK-016,5,2026-01-27,Todo salió perfecto en Áncash: el traslado nos esperaba y el hotel era tal cual las fotos.
+1107,5432,31,Camila Ortiz Ramos,cami.ortiz31@correo.example,Mexico,PK-017,5,2026-01-29,El hotel en La Libertad superó lo que esperábamos y el desayuno fue muy completo. Era un viaje de fin de semana largo.
+1108,5433,47,José Herrera Rojas,jose.herrera47@correo.example,Mexico,PK-015,4,2026-02-11,Recomiendo el paquete a Áncash; la organización fue impecable de principio a fin. Compramos el paquete desde el celular.
+1109,5439,60,Ricardo Salazar Castillo,rica.salazar60@correo.example,Argentina,PK-013,2,2026-02-20,El paquete a Loreto me pareció caro para lo que incluía; esperaba más comidas incluidas. Fuimos en temporada alta.
+1110,5448,17,José Mendoza Flores,jose.mendoza17@correo.example,Chile,PK-010,5,2026-02-20,Todo salió perfecto en Ica: el traslado nos esperaba y el hotel era tal cual las fotos. Viajé con mis padres.
+1111,5450,9,Gabriela Castillo Rojas,gabr.castillo9@correo.example,Peru,PK-009,1,2026-02-22,Se perdió una maleta durante el traslado interno en Ica y la recuperamos dos días después. Viajé sola por primera vez.
+1112,5458,68,Paula Rojas Ramos,paul.rojas68@correo.example,Peru,PK-017,4,2026-02-23,"El viaje a La Libertad cumplió lo básico, ni mejor ni peor que otras agencias. Viajamos por nuestro aniversario."
+1113,5465,106,Carlos Medina Chávez,carl.medina106@correo.example,Chile,PK-012,3,2026-02-28,El itinerario de Loreto era correcto aunque bastante apretado. Fue nuestro primer viaje con la agencia.
+1114,5468,41,Rosa Silva Díaz,rosa.silva41@correo.example,Chile,PK-014,4,2026-03-04,Recomiendo el paquete a Madre de Dios; la organización fue impecable de principio a fin. Lo reservamos con un mes de anticipación.
+1115,5476,60,Ricardo Salazar Castillo,rica.salazar60@correo.example,Argentina,PK-013,5,2026-03-11,Nos ayudaron a cambiar la fecha del viaje a Loreto sin costo adicional. Viajé con mis padres.
+1116,5482,17,José Mendoza Flores,jose.mendoza17@correo.example,Chile,PK-017,4,2026-03-15,Recomiendo el paquete a La Libertad; la organización fue impecable de principio a fin. Compramos el paquete desde el celular.
+1117,5491,82,Diego Vargas Torres,dieg.vargas82@correo.example,Peru,PK-010,4,2026-03-18,Buen paquete a Ica en general; algunas comidas incluidas eran sencillas. Viajé con mis padres.
+1118,5494,56,Martín Ramos Gómez,mart.ramos56@correo.example,Colombia,PK-011,2,2026-03-22,"Los impuestos y tasas aparecieron recién al final del pago, eso no me gustó. Viajé sola por primera vez."
+1119,5495,107,Valeria Chávez Ortiz,vale.chavez107@correo.example,Peru,PK-014,2,2026-04-05,La página de pagos se colgó dos veces antes de confirmar la reserva del paquete a Madre de Dios.
+1120,5495,20,Sofía Morales Torres,sofi.morales20@correo.example,Peru,PK-014,4,2026-04-08,Repetiría con la agencia: puntualidad en Madre de Dios y precios justos. Viajamos por nuestro aniversario.
+1121,5498,42,Daniela Ortiz Morales,dani.ortiz42@correo.example,Peru,PK-019,5,2026-04-19,Recomiendo el paquete a Amazonas; la organización fue impecable de principio a fin. Fuimos en temporada alta.
+1122,5502,45,Gabriela Mendoza Quispe,gabr.mendoza45@correo.example,Peru,PK-023,4,2026-05-16,El hotel en Ayacucho superó lo que esperábamos y el desayuno fue muy completo. Era un viaje de fin de semana largo.
+1123,5511,37,Lucía Rojas Salazar,luci.rojas37@correo.example,Peru,PK-008,2,2026-05-26,La página de pagos se colgó dos veces antes de confirmar la reserva del paquete a Puno. Viajamos en pareja.
+1124,5516,26,Sebastián Rojas Díaz,seba.rojas26@correo.example,Argentina,PK-005,5,2026-06-01,"Muy buena coordinación de la agencia en Arequipa, respondían rápido por WhatsApp. Viajamos por nuestro aniversario."
+1125,5525,36,Jorge Flores Mendoza,jorg.flores36@correo.example,Estados Unidos,PK-007,5,2026-06-03,Recomiendo el paquete a Puno; la organización fue impecable de principio a fin. Viajamos por nuestro aniversario.
+1126,5525,39,Fernando Ramos Gómez,fern.ramos39@correo.example,Mexico,PK-007,1,2026-06-06,El cupón de descuento no se aplicó en el checkout y soporte no me dio una respuesta clara. Lo compramos en una oferta del sitio web.
+1127,5527,65,Gabriela Navarro Flores,gabr.navarro65@correo.example,Chile,PK-018,3,2026-06-15,Buen paquete a Piura en general; algunas comidas incluidas eran sencillas. Viajamos por nuestro aniversario.
+1128,5530,22,Camila Rivas Chávez,cami.rivas22@correo.example,Estados Unidos,PK-018,5,2026-06-18,"Excelente experiencia en Piura, el guía conocía muchísimo de historia y fue muy puntual. Ya habíamos viajado antes con ellos."
+1129,5536,108,Sofía Rivas Castillo,sofi.rivas108@correo.example,Peru,PK-023,5,2026-06-23,"La excursión en Ayacucho fue la mejor parte del viaje, grupos pequeños y bien organizados. Viajé con mis padres."
+1130,5537,106,Carlos Medina Chávez,carl.medina106@correo.example,Chile,PK-014,5,2026-07-07,"Excelente experiencia en Madre de Dios, el guía conocía muchísimo de historia y fue muy puntual. Éramos un grupo de cuatro amigos."
+1131,5539,6,Andrés Paredes Gómez,andr.paredes6@correo.example,Peru,PK-012,5,2026-07-22,Viajamos en familia a Loreto y los niños disfrutaron todas las actividades.
+1132,5544,84,Camila Silva Castillo,cami.silva84@correo.example,Chile,PK-005,2,2026-07-23,Durante el traslado en Arequipa nos dañaron el equipaje y nadie se hizo responsable.
+1133,5551,80,Luis Morales Navarro,luis.morales80@correo.example,Chile,PK-017,5,2026-07-23,Recomiendo el paquete a La Libertad; la organización fue impecable de principio a fin. Viajé con mis padres.
+1134,5559,81,Sebastián Ortiz Quispe,seba.ortiz81@correo.example,Espana,PK-014,4,2026-07-25,El itinerario de Madre de Dios era correcto aunque bastante apretado. Lo reservamos con un mes de anticipación.
+1135,5564,62,Sofía Gómez Morales,sofi.gomez62@correo.example,Chile,PK-017,4,2026-07-26,El itinerario de La Libertad era correcto aunque bastante apretado. Lo reservamos con un mes de anticipación.
+1136,5571,39,Fernando Ramos Gómez,fern.ramos39@correo.example,Mexico,PK-016,5,2026-08-07,Repetiría con la agencia: puntualidad en Áncash y precios justos.
+1137,5572,21,Ana Mendoza Navarro,ana.mendoza21@correo.example,Espana,PK-018,3,2026-08-10,Buen paquete a Piura en general; algunas comidas incluidas eran sencillas. Fuimos en temporada alta.
+1138,5580,60,Ricardo Salazar Castillo,rica.salazar60@correo.example,Argentina,PK-006,4,2026-08-12,"Excelente experiencia en Arequipa, el guía conocía muchísimo de historia y fue muy puntual."
+1139,5583,41,Rosa Silva Díaz,rosa.silva41@correo.example,Chile,PK-019,2,2026-08-19,La atención por WhatsApp tardó demasiado en responder mis dudas antes de viajar a Amazonas.
+1140,5589,94,Rosa Mendoza Vargas,rosa.mendoza94@correo.example,Chile,PK-016,3,2026-08-22,Todo salió según lo previsto en Áncash: traslados puntuales y buen hotel.
+1141,5595,52,Andrés Chávez Medina,andr.chavez52@correo.example,Colombia,PK-021,4,2026-09-03,Todo salió perfecto en Lima: el traslado nos esperaba y el hotel era tal cual las fotos. Viajamos en pareja.
+1142,5595,48,Jorge Gómez Salazar,jorg.gomez48@correo.example,Peru,PK-021,3,2026-09-09,Buen paquete a Lima en general; algunas comidas incluidas eran sencillas.
+1143,5597,41,Rosa Silva Díaz,rosa.silva41@correo.example,Chile,PK-017,3,2026-09-13,El itinerario de La Libertad era correcto aunque bastante apretado. Ya habíamos viajado antes con ellos.
+1144,5599,35,María Vargas Paredes,mari.vargas35@correo.example,Chile,PK-020,5,2026-10-01,"Muy buena coordinación de la agencia en Lima, respondían rápido por WhatsApp."
+1145,5602,13,Andrés Castillo Gómez,andr.castillo13@correo.example,Peru,PK-019,4,2026-10-04,"La excursión en Amazonas fue la mejor parte del viaje, grupos pequeños y bien organizados. Éramos un grupo de cuatro amigos."
+1146,5602,50,Ricardo Mendoza Salazar,rica.mendoza50@correo.example,Argentina,PK-019,2,2026-10-09,Me cobraron dos veces la reserva a Amazonas; el reembolso tardó más de diez días. Viajamos por nuestro aniversario.
+1147,5609,32,Carlos Silva Ortiz,carl.silva32@correo.example,Peru,PK-018,2,2026-10-16,La excursión en Piura estaba sobrevendida y tuvimos que esperar al siguiente grupo.
+1148,5612,105,Luis Rivas Gómez,luis.rivas105@correo.example,Peru,PK-007,4,2026-10-19,"El viaje a Puno cumplió lo básico, ni mejor ni peor que otras agencias. Lo reservamos con un mes de anticipación."
+1149,5618,25,Carlos Torres Ramos,carl.torres25@correo.example,Argentina,PK-019,4,2026-10-22,"El viaje a Amazonas cumplió lo básico, ni mejor ni peor que otras agencias. Viajé con mis padres."
+1150,5626,66,José Flores Rivas,jose.flores66@correo.example,Colombia,PK-005,4,2026-10-29,El itinerario de Arequipa era correcto aunque bastante apretado.
+1151,5178,92,Ana Chávez Torres,ana.chavez92@correo.example,Peru,PK-018,5,2024-12-13,Recomiendo el paquete a Piura; la organización fue impecable de principio a fin. Fue nuestro primer viaje con la agencia.

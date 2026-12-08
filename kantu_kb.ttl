@@ -1,0 +1,1530 @@
+@prefix kantu: <http://viajeskantu.pe/ontologia#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kantu:Destino a rdfs:Class .
+
+kantu:Paquete a rdfs:Class .
+
+kantu:Resena a rdfs:Class .
+
+kantu:calificacion a rdf:Property ;
+    rdfs:domain kantu:Resena ;
+    rdfs:range xsd:integer .
+
+kantu:codigo a rdf:Property ;
+    rdfs:domain kantu:Paquete ;
+    rdfs:range xsd:string .
+
+kantu:cuposProximaSalida a rdf:Property ;
+    rdfs:domain kantu:Paquete ;
+    rdfs:range xsd:integer .
+
+kantu:dias a rdf:Property ;
+    rdfs:domain kantu:Paquete ;
+    rdfs:range xsd:integer .
+
+kantu:evaluaPaquete a rdf:Property ;
+    rdfs:domain kantu:Resena ;
+    rdfs:range kantu:Paquete .
+
+kantu:fecha a rdf:Property ;
+    rdfs:domain kantu:Resena ;
+    rdfs:range xsd:date .
+
+kantu:nombre a rdf:Property ;
+    rdfs:domain kantu:Paquete ;
+    rdfs:range xsd:string .
+
+kantu:nombreDestino a rdf:Property ;
+    rdfs:domain kantu:Destino ;
+    rdfs:range xsd:string .
+
+kantu:paisOrigen a rdf:Property ;
+    rdfs:domain kantu:Resena ;
+    rdfs:range xsd:string .
+
+kantu:paquete_PK-001 a kantu:Paquete ;
+    kantu:codigo "PK-001"^^xsd:string ;
+    kantu:cuposProximaSalida 20 ;
+    kantu:dias 4 ;
+    kantu:nombre "Cusco y Machu Picchu 4D/3N"^^xsd:string ;
+    kantu:precioPEN 2450 ;
+    kantu:tieneDestino kantu:destino_Cusco ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:paquete_PK-024 a kantu:Paquete ;
+    kantu:codigo "PK-024"^^xsd:string ;
+    kantu:cuposProximaSalida 0 ;
+    kantu:dias 10 ;
+    kantu:nombre "Gran Ruta del Sur 10D/9N"^^xsd:string ;
+    kantu:precioPEN 6890 ;
+    kantu:tieneDestino kantu:destino_Cusco ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:precioPEN a rdf:Property ;
+    rdfs:domain kantu:Paquete ;
+    rdfs:range xsd:integer .
+
+kantu:resenaId a rdf:Property ;
+    rdfs:domain kantu:Resena ;
+    rdfs:range xsd:integer .
+
+kantu:resena_1001 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2024-01-02"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1001 ;
+    kantu:texto "Todo salió según lo previsto en Ayacucho: traslados puntuales y buen hotel. Ya habíamos viajado antes con ellos."^^xsd:string .
+
+kantu:resena_1002 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2024-01-04"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1002 ;
+    kantu:texto "La excursión en Ayacucho fue la mejor parte del viaje, grupos pequeños y bien organizados."^^xsd:string .
+
+kantu:resena_1003 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-021 ;
+    kantu:fecha "2024-01-07"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1003 ;
+    kantu:texto "Se perdió una maleta durante el traslado interno en Lima y la recuperamos dos días después. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1004 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-007 ;
+    kantu:fecha "2024-01-08"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1004 ;
+    kantu:texto "Repetiría con la agencia: puntualidad en Puno y precios justos. Viajamos en pareja."^^xsd:string .
+
+kantu:resena_1005 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-008 ;
+    kantu:fecha "2024-01-16"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1005 ;
+    kantu:texto "Repetiría con la agencia: puntualidad en Puno y precios justos. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1006 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-015 ;
+    kantu:fecha "2024-01-23"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1006 ;
+    kantu:texto "El guía en Áncash fue muy puntual y explicó todo con paciencia."^^xsd:string .
+
+kantu:resena_1007 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-01-24"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1007 ;
+    kantu:texto "Repetiría con la agencia: puntualidad en La Libertad y precios justos. Fue nuestro primer viaje con la agencia."^^xsd:string .
+
+kantu:resena_1008 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-021 ;
+    kantu:fecha "2024-02-16"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1008 ;
+    kantu:texto "La excursión en Lima fue la mejor parte del viaje, grupos pequeños y bien organizados."^^xsd:string .
+
+kantu:resena_1009 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2024-03-06"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1009 ;
+    kantu:texto "El bus turístico hacia Madre de Dios se canceló y la agencia tardó un día entero en reprogramar el itinerario."^^xsd:string .
+
+kantu:resena_1010 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2024-03-15"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1010 ;
+    kantu:texto "Nos ayudaron a cambiar la fecha del viaje a Ayacucho sin costo adicional. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1011 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2024-03-16"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1011 ;
+    kantu:texto "Viajamos en familia a Ayacucho y los niños disfrutaron todas las actividades. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1012 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2024-03-21"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1012 ;
+    kantu:texto "Nos ayudaron a cambiar la fecha del viaje a Piura sin costo adicional. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1013 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2024-03-24"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1013 ;
+    kantu:texto "Se perdió una maleta durante el traslado interno en Madre de Dios y la recuperamos dos días después. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1014 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-021 ;
+    kantu:fecha "2024-04-03"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1014 ;
+    kantu:texto "La van del tour en Lima se averió en la carretera y esperamos tres horas un reemplazo. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1015 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-04-09"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1015 ;
+    kantu:texto "Nos asignaron en La Libertad un hotel distinto al contratado, con habitaciones mucho más pequeñas. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1016 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-04-15"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1016 ;
+    kantu:texto "Muy buena coordinación de la agencia en La Libertad, respondían rápido por WhatsApp."^^xsd:string .
+
+kantu:resena_1017 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-04-30"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1017 ;
+    kantu:texto "El bus turístico a La Libertad salió tres horas tarde y se acortaron todas las visitas del día. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1018 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-05-17"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1018 ;
+    kantu:texto "La van del tour en La Libertad se averió en la carretera y esperamos tres horas un reemplazo. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1019 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-05-19"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1019 ;
+    kantu:texto "Todo salió perfecto en La Libertad: el traslado nos esperaba y el hotel era tal cual las fotos. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1020 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2024-05-21"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1020 ;
+    kantu:texto "El vehículo de Madre de Dios estaba sucio, sin cinturones de seguridad y con el aire acondicionado malogrado. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1021 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2024-05-22"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1021 ;
+    kantu:texto "En Madre de Dios el bote iba lleno por encima de su capacidad y no había chalecos para todos. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1022 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2024-05-28"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1022 ;
+    kantu:texto "Muy buena coordinación de la agencia en Loreto, respondían rápido por WhatsApp."^^xsd:string .
+
+kantu:resena_1023 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2024-05-29"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1023 ;
+    kantu:texto "La factura llegó con datos incorrectos y tuve que pedir la corrección tres veces. Viajamos en pareja."^^xsd:string .
+
+kantu:resena_1024 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2024-06-03"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1024 ;
+    kantu:texto "Me cobraron dos veces la reserva a Arequipa; el reembolso tardó más de diez días. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1025 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2024-07-09"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1025 ;
+    kantu:texto "Las recomendaciones de restaurantes en Arequipa fueron un gran acierto. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1026 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-015 ;
+    kantu:fecha "2024-07-14"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1026 ;
+    kantu:texto "Las recomendaciones de restaurantes en Áncash fueron un gran acierto. Fue nuestro primer viaje con la agencia."^^xsd:string .
+
+kantu:resena_1027 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-009 ;
+    kantu:fecha "2024-07-31"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1027 ;
+    kantu:texto "El bus turístico hacia Ica se canceló y la agencia tardó un día entero en reprogramar el itinerario. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1028 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-008 ;
+    kantu:fecha "2024-08-21"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1028 ;
+    kantu:texto "Nadie nos recogió para la visita guiada en Puno; la agencia dijo que el guía estaba enfermo. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1029 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-009 ;
+    kantu:fecha "2024-08-25"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1029 ;
+    kantu:texto "El vehículo de Ica estaba sucio, sin cinturones de seguridad y con el aire acondicionado malogrado. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1030 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-009 ;
+    kantu:fecha "2024-08-31"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1030 ;
+    kantu:texto "Las recomendaciones de restaurantes en Ica fueron un gran acierto. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1031 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2024-09-07"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1031 ;
+    kantu:texto "La van del tour en Piura se averió en la carretera y esperamos tres horas un reemplazo. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1032 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2024-09-11"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1032 ;
+    kantu:texto "La excursión en Amazonas fue la mejor parte del viaje, grupos pequeños y bien organizados."^^xsd:string .
+
+kantu:resena_1033 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-003 ;
+    kantu:fecha "2024-10-02"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1033 ;
+    kantu:texto "El bus turístico a Cusco salió tres horas tarde y se acortaron todas las visitas del día. Era un viaje de fin de semana largo."^^xsd:string .
+
+kantu:resena_1034 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-013 ;
+    kantu:fecha "2024-10-02"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1034 ;
+    kantu:texto "El guía en Loreto fue muy puntual y explicó todo con paciencia."^^xsd:string .
+
+kantu:resena_1035 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-10-11"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1035 ;
+    kantu:texto "El hotel en La Libertad superó lo que esperábamos y el desayuno fue muy completo."^^xsd:string .
+
+kantu:resena_1036 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-10-12"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1036 ;
+    kantu:texto "Los impuestos y tasas aparecieron recién al final del pago, eso no me gustó. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1037 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2024-10-21"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1037 ;
+    kantu:texto "Perdimos la conexión en Áncash porque los boletos de bus estaban con la fecha equivocada."^^xsd:string .
+
+kantu:resena_1038 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-022 ;
+    kantu:fecha "2024-11-01"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1038 ;
+    kantu:texto "El cupón de descuento no se aplicó en el checkout y soporte no me dio una respuesta clara. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1039 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-022 ;
+    kantu:fecha "2024-12-02"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1039 ;
+    kantu:texto "El viaje a Pasco cumplió lo básico, ni mejor ni peor que otras agencias."^^xsd:string .
+
+kantu:resena_1040 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-002 ;
+    kantu:fecha "2024-12-11"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1040 ;
+    kantu:texto "Excelente experiencia en Cusco, el guía conocía muchísimo de historia y fue muy puntual. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1041 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2024-12-13"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1041 ;
+    kantu:texto "Recomiendo el paquete a Piura; la organización fue impecable de principio a fin. Fue nuestro primer viaje con la agencia."^^xsd:string .
+
+kantu:resena_1042 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2024-12-17"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1042 ;
+    kantu:texto "El paquete a Piura me pareció caro para lo que incluía; esperaba más comidas incluidas. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1043 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2024-12-18"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1043 ;
+    kantu:texto "La atención por WhatsApp tardó demasiado en responder mis dudas antes de viajar a Piura. Era un viaje de fin de semana largo."^^xsd:string .
+
+kantu:resena_1044 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-003 ;
+    kantu:fecha "2024-12-19"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1044 ;
+    kantu:texto "Las recomendaciones de restaurantes en Cusco fueron un gran acierto. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1045 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2024-12-21"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1045 ;
+    kantu:texto "Reprogramaron el vuelo interno a Madre de Dios y no nos avisaron hasta llegar al aeropuerto. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1046 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2024-12-24"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1046 ;
+    kantu:texto "La excursión en La Libertad estaba sobrevendida y tuvimos que esperar al siguiente grupo. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1047 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2025-01-10"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1047 ;
+    kantu:texto "La excursión en Áncash estaba sobrevendida y tuvimos que esperar al siguiente grupo."^^xsd:string .
+
+kantu:resena_1048 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2025-01-13"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1048 ;
+    kantu:texto "Viajamos en familia a Áncash y los niños disfrutaron todas las actividades. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1049 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2025-01-15"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1049 ;
+    kantu:texto "Repetiría con la agencia: puntualidad en Áncash y precios justos. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1050 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-003 ;
+    kantu:fecha "2025-01-21"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1050 ;
+    kantu:texto "Había más pasajeros que asientos en la van de Cusco; viajamos parados parte del camino. Fue nuestro primer viaje con la agencia."^^xsd:string .
+
+kantu:resena_1051 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-003 ;
+    kantu:fecha "2025-01-21"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1051 ;
+    kantu:texto "Nos ayudaron a cambiar la fecha del viaje a Cusco sin costo adicional. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1052 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-003 ;
+    kantu:fecha "2025-01-23"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1052 ;
+    kantu:texto "Excelente experiencia en Cusco, el guía conocía muchísimo de historia y fue muy puntual. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1053 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-006 ;
+    kantu:fecha "2025-01-26"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1053 ;
+    kantu:texto "Había más pasajeros que asientos en la van de Arequipa; viajamos parados parte del camino. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1054 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-015 ;
+    kantu:fecha "2025-02-05"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1054 ;
+    kantu:texto "El guía en Áncash fue muy puntual y explicó todo con paciencia."^^xsd:string .
+
+kantu:resena_1055 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-015 ;
+    kantu:fecha "2025-02-06"^^xsd:date ;
+    kantu:paisOrigen "Estados Unidos"^^xsd:string ;
+    kantu:resenaId 1055 ;
+    kantu:texto "La excursión en Áncash fue la mejor parte del viaje, grupos pequeños y bien organizados. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1056 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2025-02-16"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1056 ;
+    kantu:texto "Las recomendaciones de restaurantes en La Libertad fueron un gran acierto. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1057 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-002 ;
+    kantu:fecha "2025-02-21"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1057 ;
+    kantu:texto "Todo salió perfecto en Cusco: el traslado nos esperaba y el hotel era tal cual las fotos. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1058 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2025-02-24"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1058 ;
+    kantu:texto "El guía del tour en La Libertad nunca se presentó y perdimos la excursión del primer día. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1059 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2025-03-03"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1059 ;
+    kantu:texto "La factura llegó con datos incorrectos y tuve que pedir la corrección tres veces. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1060 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-004 ;
+    kantu:fecha "2025-03-08"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1060 ;
+    kantu:texto "Viajamos en familia a Cusco y los niños disfrutaron todas las actividades."^^xsd:string .
+
+kantu:resena_1061 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2025-03-17"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1061 ;
+    kantu:texto "La reserva del hotel en Arequipa no existía y nos reubicaron lejos del centro a medianoche. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1062 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2025-03-19"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1062 ;
+    kantu:texto "Excelente experiencia en Arequipa, el guía conocía muchísimo de historia y fue muy puntual. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1063 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-009 ;
+    kantu:fecha "2025-03-20"^^xsd:date ;
+    kantu:paisOrigen "Colombia"^^xsd:string ;
+    kantu:resenaId 1063 ;
+    kantu:texto "En Ica el bote iba lleno por encima de su capacidad y no había chalecos para todos."^^xsd:string .
+
+kantu:resena_1064 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2025-03-23"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1064 ;
+    kantu:texto "El bus turístico hacia Piura se canceló y la agencia tardó un día entero en reprogramar el itinerario."^^xsd:string .
+
+kantu:resena_1065 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2025-04-09"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1065 ;
+    kantu:texto "Esperamos el transfer en el aeropuerto de Madre de Dios más de una hora; el conductor apareció sin disculparse. Ya habíamos viajado antes con ellos."^^xsd:string .
+
+kantu:resena_1066 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-010 ;
+    kantu:fecha "2025-04-29"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1066 ;
+    kantu:texto "Excelente experiencia en Ica, el guía conocía muchísimo de historia y fue muy puntual."^^xsd:string .
+
+kantu:resena_1067 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-022 ;
+    kantu:fecha "2025-05-03"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1067 ;
+    kantu:texto "El viaje a Pasco cumplió lo básico, ni mejor ni peor que otras agencias. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1068 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2025-05-16"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1068 ;
+    kantu:texto "Nos ayudaron a cambiar la fecha del viaje a Ayacucho sin costo adicional. Viajamos en pareja."^^xsd:string .
+
+kantu:resena_1069 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-020 ;
+    kantu:fecha "2025-05-17"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1069 ;
+    kantu:texto "Viajamos en familia a Lima y los niños disfrutaron todas las actividades. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1070 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-015 ;
+    kantu:fecha "2025-05-19"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1070 ;
+    kantu:texto "El vehículo de Áncash estaba sucio, sin cinturones de seguridad y con el aire acondicionado malogrado."^^xsd:string .
+
+kantu:resena_1071 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2025-05-28"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1071 ;
+    kantu:texto "Buen paquete a Ayacucho en general; algunas comidas incluidas eran sencillas. Ya habíamos viajado antes con ellos."^^xsd:string .
+
+kantu:resena_1072 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-013 ;
+    kantu:fecha "2025-05-28"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1072 ;
+    kantu:texto "Todo salió perfecto en Loreto: el traslado nos esperaba y el hotel era tal cual las fotos. Viajamos en pareja."^^xsd:string .
+
+kantu:resena_1073 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2025-05-29"^^xsd:date ;
+    kantu:paisOrigen "Estados Unidos"^^xsd:string ;
+    kantu:resenaId 1073 ;
+    kantu:texto "Nos ayudaron a cambiar la fecha del viaje a Amazonas sin costo adicional."^^xsd:string .
+
+kantu:resena_1074 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2025-05-31"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1074 ;
+    kantu:texto "Muy buena coordinación de la agencia en Madre de Dios, respondían rápido por WhatsApp."^^xsd:string .
+
+kantu:resena_1075 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2025-06-03"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1075 ;
+    kantu:texto "El traslado del aeropuerto al hotel en Amazonas llegó casi dos horas tarde y nadie nos avisó. Fue nuestro primer viaje con la agencia."^^xsd:string .
+
+kantu:resena_1076 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-022 ;
+    kantu:fecha "2025-06-10"^^xsd:date ;
+    kantu:paisOrigen "Estados Unidos"^^xsd:string ;
+    kantu:resenaId 1076 ;
+    kantu:texto "Repetiría con la agencia: puntualidad en Pasco y precios justos. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1077 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2025-06-23"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1077 ;
+    kantu:texto "Todo salió perfecto en Loreto: el traslado nos esperaba y el hotel era tal cual las fotos. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1078 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2025-06-23"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1078 ;
+    kantu:texto "Todo salió perfecto en Loreto: el traslado nos esperaba y el hotel era tal cual las fotos. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1079 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2025-06-27"^^xsd:date ;
+    kantu:paisOrigen "Estados Unidos"^^xsd:string ;
+    kantu:resenaId 1079 ;
+    kantu:texto "Durante el traslado en Loreto nos dañaron el equipaje y nadie se hizo responsable."^^xsd:string .
+
+kantu:resena_1080 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2025-07-16"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1080 ;
+    kantu:texto "El hotel en Áncash superó lo que esperábamos y el desayuno fue muy completo. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1081 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2025-08-01"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1081 ;
+    kantu:texto "Las recomendaciones de restaurantes en Madre de Dios fueron un gran acierto. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1082 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-011 ;
+    kantu:fecha "2025-08-18"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1082 ;
+    kantu:texto "La página de pagos se colgó dos veces antes de confirmar la reserva del paquete a Ica. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1083 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-011 ;
+    kantu:fecha "2025-08-24"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1083 ;
+    kantu:texto "La van del tour en Ica se averió en la carretera y esperamos tres horas un reemplazo. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1084 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-013 ;
+    kantu:fecha "2025-08-31"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1084 ;
+    kantu:texto "Nos ayudaron a cambiar la fecha del viaje a Loreto sin costo adicional."^^xsd:string .
+
+kantu:resena_1085 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-013 ;
+    kantu:fecha "2025-09-02"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1085 ;
+    kantu:texto "El cupón de descuento no se aplicó en el checkout y soporte no me dio una respuesta clara. Viajamos en pareja."^^xsd:string .
+
+kantu:resena_1086 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2025-09-06"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1086 ;
+    kantu:texto "Reprogramaron el vuelo interno a Piura y no nos avisaron hasta llegar al aeropuerto. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1087 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2025-09-18"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1087 ;
+    kantu:texto "Buen paquete a Arequipa en general; algunas comidas incluidas eran sencillas. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1088 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2025-09-23"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1088 ;
+    kantu:texto "El itinerario de Arequipa era correcto aunque bastante apretado. Éramos un grupo de cuatro amigos."^^xsd:string .
+
+kantu:resena_1089 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2025-09-24"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1089 ;
+    kantu:texto "Perdimos la conexión en La Libertad porque los boletos de bus estaban con la fecha equivocada. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1090 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-020 ;
+    kantu:fecha "2025-10-08"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1090 ;
+    kantu:texto "La movilidad de recojo en Lima nunca llegó a la hora indicada y tuvimos que tomar un taxi por nuestra cuenta. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1091 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-007 ;
+    kantu:fecha "2025-10-27"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1091 ;
+    kantu:texto "El hotel en Puno superó lo que esperábamos y el desayuno fue muy completo. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1092 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2025-10-27"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1092 ;
+    kantu:texto "Muy buena coordinación de la agencia en La Libertad, respondían rápido por WhatsApp. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1093 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-022 ;
+    kantu:fecha "2025-11-02"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1093 ;
+    kantu:texto "Las recomendaciones de restaurantes en Pasco fueron un gran acierto."^^xsd:string .
+
+kantu:resena_1094 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-021 ;
+    kantu:fecha "2025-11-10"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1094 ;
+    kantu:texto "El guía asignado en Lima no llegó y nos unieron a otro grupo en un idioma que no entendíamos."^^xsd:string .
+
+kantu:resena_1095 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2025-11-13"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1095 ;
+    kantu:texto "Viajamos en familia a Madre de Dios y los niños disfrutaron todas las actividades."^^xsd:string .
+
+kantu:resena_1096 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2025-11-15"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1096 ;
+    kantu:texto "Muy buena coordinación de la agencia en Ayacucho, respondían rápido por WhatsApp. Era un viaje de fin de semana largo."^^xsd:string .
+
+kantu:resena_1097 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-020 ;
+    kantu:fecha "2025-11-16"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1097 ;
+    kantu:texto "El hotel en Lima superó lo que esperábamos y el desayuno fue muy completo. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1098 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-020 ;
+    kantu:fecha "2025-11-28"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1098 ;
+    kantu:texto "La excursión en Lima fue la mejor parte del viaje, grupos pequeños y bien organizados."^^xsd:string .
+
+kantu:resena_1099 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-020 ;
+    kantu:fecha "2025-12-02"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1099 ;
+    kantu:texto "El recojo en el hotel de Lima se retrasó tanto que casi perdemos el vuelo de regreso. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1100 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2025-12-02"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1100 ;
+    kantu:texto "Viajamos en familia a Amazonas y los niños disfrutaron todas las actividades. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1101 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2025-12-04"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1101 ;
+    kantu:texto "Al llegar a La Libertad nos cambiaron el hotel por uno de menor categoría sin previo aviso. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1102 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2025-12-24"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1102 ;
+    kantu:texto "Todo salió según lo previsto en Madre de Dios: traslados puntuales y buen hotel. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1103 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2025-12-26"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1103 ;
+    kantu:texto "El viaje a Loreto cumplió lo básico, ni mejor ni peor que otras agencias. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1104 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2026-01-11"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1104 ;
+    kantu:texto "El hotel en Loreto superó lo que esperábamos y el desayuno fue muy completo. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1105 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2026-01-17"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1105 ;
+    kantu:texto "Excelente experiencia en La Libertad, el guía conocía muchísimo de historia y fue muy puntual."^^xsd:string .
+
+kantu:resena_1106 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2026-01-27"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1106 ;
+    kantu:texto "Todo salió perfecto en Áncash: el traslado nos esperaba y el hotel era tal cual las fotos."^^xsd:string .
+
+kantu:resena_1107 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2026-01-29"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1107 ;
+    kantu:texto "El hotel en La Libertad superó lo que esperábamos y el desayuno fue muy completo. Era un viaje de fin de semana largo."^^xsd:string .
+
+kantu:resena_1108 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-015 ;
+    kantu:fecha "2026-02-11"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1108 ;
+    kantu:texto "Recomiendo el paquete a Áncash; la organización fue impecable de principio a fin. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1109 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-013 ;
+    kantu:fecha "2026-02-20"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1109 ;
+    kantu:texto "El paquete a Loreto me pareció caro para lo que incluía; esperaba más comidas incluidas. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1110 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-010 ;
+    kantu:fecha "2026-02-20"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1110 ;
+    kantu:texto "Todo salió perfecto en Ica: el traslado nos esperaba y el hotel era tal cual las fotos. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1111 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-009 ;
+    kantu:fecha "2026-02-22"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1111 ;
+    kantu:texto "Se perdió una maleta durante el traslado interno en Ica y la recuperamos dos días después. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1112 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2026-02-23"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1112 ;
+    kantu:texto "El viaje a La Libertad cumplió lo básico, ni mejor ni peor que otras agencias. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1113 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2026-02-28"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1113 ;
+    kantu:texto "El itinerario de Loreto era correcto aunque bastante apretado. Fue nuestro primer viaje con la agencia."^^xsd:string .
+
+kantu:resena_1114 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2026-03-04"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1114 ;
+    kantu:texto "Recomiendo el paquete a Madre de Dios; la organización fue impecable de principio a fin. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1115 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-013 ;
+    kantu:fecha "2026-03-11"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1115 ;
+    kantu:texto "Nos ayudaron a cambiar la fecha del viaje a Loreto sin costo adicional. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1116 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2026-03-15"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1116 ;
+    kantu:texto "Recomiendo el paquete a La Libertad; la organización fue impecable de principio a fin. Compramos el paquete desde el celular."^^xsd:string .
+
+kantu:resena_1117 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-010 ;
+    kantu:fecha "2026-03-18"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1117 ;
+    kantu:texto "Buen paquete a Ica en general; algunas comidas incluidas eran sencillas. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1118 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-011 ;
+    kantu:fecha "2026-03-22"^^xsd:date ;
+    kantu:paisOrigen "Colombia"^^xsd:string ;
+    kantu:resenaId 1118 ;
+    kantu:texto "Los impuestos y tasas aparecieron recién al final del pago, eso no me gustó. Viajé sola por primera vez."^^xsd:string .
+
+kantu:resena_1119 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2026-04-05"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1119 ;
+    kantu:texto "La página de pagos se colgó dos veces antes de confirmar la reserva del paquete a Madre de Dios."^^xsd:string .
+
+kantu:resena_1120 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2026-04-08"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1120 ;
+    kantu:texto "Repetiría con la agencia: puntualidad en Madre de Dios y precios justos. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1121 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2026-04-19"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1121 ;
+    kantu:texto "Recomiendo el paquete a Amazonas; la organización fue impecable de principio a fin. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1122 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2026-05-16"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1122 ;
+    kantu:texto "El hotel en Ayacucho superó lo que esperábamos y el desayuno fue muy completo. Era un viaje de fin de semana largo."^^xsd:string .
+
+kantu:resena_1123 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-008 ;
+    kantu:fecha "2026-05-26"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1123 ;
+    kantu:texto "La página de pagos se colgó dos veces antes de confirmar la reserva del paquete a Puno. Viajamos en pareja."^^xsd:string .
+
+kantu:resena_1124 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2026-06-01"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1124 ;
+    kantu:texto "Muy buena coordinación de la agencia en Arequipa, respondían rápido por WhatsApp. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1125 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-007 ;
+    kantu:fecha "2026-06-03"^^xsd:date ;
+    kantu:paisOrigen "Estados Unidos"^^xsd:string ;
+    kantu:resenaId 1125 ;
+    kantu:texto "Recomiendo el paquete a Puno; la organización fue impecable de principio a fin. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1126 a kantu:Resena ;
+    kantu:calificacion 1 ;
+    kantu:evaluaPaquete kantu:paquete_PK-007 ;
+    kantu:fecha "2026-06-06"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1126 ;
+    kantu:texto "El cupón de descuento no se aplicó en el checkout y soporte no me dio una respuesta clara. Lo compramos en una oferta del sitio web."^^xsd:string .
+
+kantu:resena_1127 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2026-06-15"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1127 ;
+    kantu:texto "Buen paquete a Piura en general; algunas comidas incluidas eran sencillas. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1128 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2026-06-18"^^xsd:date ;
+    kantu:paisOrigen "Estados Unidos"^^xsd:string ;
+    kantu:resenaId 1128 ;
+    kantu:texto "Excelente experiencia en Piura, el guía conocía muchísimo de historia y fue muy puntual. Ya habíamos viajado antes con ellos."^^xsd:string .
+
+kantu:resena_1129 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-023 ;
+    kantu:fecha "2026-06-23"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1129 ;
+    kantu:texto "La excursión en Ayacucho fue la mejor parte del viaje, grupos pequeños y bien organizados. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1130 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2026-07-07"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1130 ;
+    kantu:texto "Excelente experiencia en Madre de Dios, el guía conocía muchísimo de historia y fue muy puntual. Éramos un grupo de cuatro amigos."^^xsd:string .
+
+kantu:resena_1131 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-012 ;
+    kantu:fecha "2026-07-22"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1131 ;
+    kantu:texto "Viajamos en familia a Loreto y los niños disfrutaron todas las actividades."^^xsd:string .
+
+kantu:resena_1132 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2026-07-23"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1132 ;
+    kantu:texto "Durante el traslado en Arequipa nos dañaron el equipaje y nadie se hizo responsable."^^xsd:string .
+
+kantu:resena_1133 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2026-07-23"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1133 ;
+    kantu:texto "Recomiendo el paquete a La Libertad; la organización fue impecable de principio a fin. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1134 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-014 ;
+    kantu:fecha "2026-07-25"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1134 ;
+    kantu:texto "El itinerario de Madre de Dios era correcto aunque bastante apretado. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1135 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2026-07-26"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1135 ;
+    kantu:texto "El itinerario de La Libertad era correcto aunque bastante apretado. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1136 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2026-08-07"^^xsd:date ;
+    kantu:paisOrigen "Mexico"^^xsd:string ;
+    kantu:resenaId 1136 ;
+    kantu:texto "Repetiría con la agencia: puntualidad en Áncash y precios justos."^^xsd:string .
+
+kantu:resena_1137 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2026-08-10"^^xsd:date ;
+    kantu:paisOrigen "Espana"^^xsd:string ;
+    kantu:resenaId 1137 ;
+    kantu:texto "Buen paquete a Piura en general; algunas comidas incluidas eran sencillas. Fuimos en temporada alta."^^xsd:string .
+
+kantu:resena_1138 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-006 ;
+    kantu:fecha "2026-08-12"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1138 ;
+    kantu:texto "Excelente experiencia en Arequipa, el guía conocía muchísimo de historia y fue muy puntual."^^xsd:string .
+
+kantu:resena_1139 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2026-08-19"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1139 ;
+    kantu:texto "La atención por WhatsApp tardó demasiado en responder mis dudas antes de viajar a Amazonas."^^xsd:string .
+
+kantu:resena_1140 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-016 ;
+    kantu:fecha "2026-08-22"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1140 ;
+    kantu:texto "Todo salió según lo previsto en Áncash: traslados puntuales y buen hotel."^^xsd:string .
+
+kantu:resena_1141 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-021 ;
+    kantu:fecha "2026-09-03"^^xsd:date ;
+    kantu:paisOrigen "Colombia"^^xsd:string ;
+    kantu:resenaId 1141 ;
+    kantu:texto "Todo salió perfecto en Lima: el traslado nos esperaba y el hotel era tal cual las fotos. Viajamos en pareja."^^xsd:string .
+
+kantu:resena_1142 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-021 ;
+    kantu:fecha "2026-09-09"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1142 ;
+    kantu:texto "Buen paquete a Lima en general; algunas comidas incluidas eran sencillas."^^xsd:string .
+
+kantu:resena_1143 a kantu:Resena ;
+    kantu:calificacion 3 ;
+    kantu:evaluaPaquete kantu:paquete_PK-017 ;
+    kantu:fecha "2026-09-13"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1143 ;
+    kantu:texto "El itinerario de La Libertad era correcto aunque bastante apretado. Ya habíamos viajado antes con ellos."^^xsd:string .
+
+kantu:resena_1144 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-020 ;
+    kantu:fecha "2026-10-01"^^xsd:date ;
+    kantu:paisOrigen "Chile"^^xsd:string ;
+    kantu:resenaId 1144 ;
+    kantu:texto "Muy buena coordinación de la agencia en Lima, respondían rápido por WhatsApp."^^xsd:string .
+
+kantu:resena_1145 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2026-10-04"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1145 ;
+    kantu:texto "La excursión en Amazonas fue la mejor parte del viaje, grupos pequeños y bien organizados. Éramos un grupo de cuatro amigos."^^xsd:string .
+
+kantu:resena_1146 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2026-10-09"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1146 ;
+    kantu:texto "Me cobraron dos veces la reserva a Amazonas; el reembolso tardó más de diez días. Viajamos por nuestro aniversario."^^xsd:string .
+
+kantu:resena_1147 a kantu:Resena ;
+    kantu:calificacion 2 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2026-10-16"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1147 ;
+    kantu:texto "La excursión en Piura estaba sobrevendida y tuvimos que esperar al siguiente grupo."^^xsd:string .
+
+kantu:resena_1148 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-007 ;
+    kantu:fecha "2026-10-19"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1148 ;
+    kantu:texto "El viaje a Puno cumplió lo básico, ni mejor ni peor que otras agencias. Lo reservamos con un mes de anticipación."^^xsd:string .
+
+kantu:resena_1149 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-019 ;
+    kantu:fecha "2026-10-22"^^xsd:date ;
+    kantu:paisOrigen "Argentina"^^xsd:string ;
+    kantu:resenaId 1149 ;
+    kantu:texto "El viaje a Amazonas cumplió lo básico, ni mejor ni peor que otras agencias. Viajé con mis padres."^^xsd:string .
+
+kantu:resena_1150 a kantu:Resena ;
+    kantu:calificacion 4 ;
+    kantu:evaluaPaquete kantu:paquete_PK-005 ;
+    kantu:fecha "2026-10-29"^^xsd:date ;
+    kantu:paisOrigen "Colombia"^^xsd:string ;
+    kantu:resenaId 1150 ;
+    kantu:texto "El itinerario de Arequipa era correcto aunque bastante apretado."^^xsd:string .
+
+kantu:resena_1151 a kantu:Resena ;
+    kantu:calificacion 5 ;
+    kantu:evaluaPaquete kantu:paquete_PK-018 ;
+    kantu:fecha "2024-12-13"^^xsd:date ;
+    kantu:paisOrigen "Peru"^^xsd:string ;
+    kantu:resenaId 1151 ;
+    kantu:texto "Recomiendo el paquete a Piura; la organización fue impecable de principio a fin. Fue nuestro primer viaje con la agencia."^^xsd:string .
+
+kantu:texto a rdf:Property ;
+    rdfs:domain kantu:Resena ;
+    rdfs:range xsd:string .
+
+kantu:tieneDestino a rdf:Property ;
+    rdfs:domain kantu:Paquete ;
+    rdfs:range kantu:Destino .
+
+kantu:tipo a rdf:Property ;
+    rdfs:domain kantu:Paquete ;
+    rdfs:range xsd:string .
+
+kantu:destino_Amazonas a kantu:Destino ;
+    kantu:nombreDestino "Amazonas"^^xsd:string .
+
+kantu:destino_Ayacucho a kantu:Destino ;
+    kantu:nombreDestino "Ayacucho"^^xsd:string .
+
+kantu:destino_La_Libertad a kantu:Destino ;
+    kantu:nombreDestino "La Libertad"^^xsd:string .
+
+kantu:destino_Madre_de_Dios a kantu:Destino ;
+    kantu:nombreDestino "Madre de Dios"^^xsd:string .
+
+kantu:destino_Pasco a kantu:Destino ;
+    kantu:nombreDestino "Pasco"^^xsd:string .
+
+kantu:destino_Piura a kantu:Destino ;
+    kantu:nombreDestino "Piura"^^xsd:string .
+
+kantu:paquete_PK-004 a kantu:Paquete ;
+    kantu:codigo "PK-004"^^xsd:string ;
+    kantu:cuposProximaSalida 25 ;
+    kantu:dias 4 ;
+    kantu:nombre "Camino Inca clásico 4D/3N"^^xsd:string ;
+    kantu:precioPEN 3650 ;
+    kantu:tieneDestino kantu:destino_Cusco ;
+    kantu:tipo "Aventura"^^xsd:string .
+
+kantu:destino_Ancash a kantu:Destino ;
+    kantu:nombreDestino "Áncash"^^xsd:string .
+
+kantu:destino_Arequipa a kantu:Destino ;
+    kantu:nombreDestino "Arequipa"^^xsd:string .
+
+kantu:destino_Lima a kantu:Destino ;
+    kantu:nombreDestino "Lima"^^xsd:string .
+
+kantu:destino_Loreto a kantu:Destino ;
+    kantu:nombreDestino "Loreto"^^xsd:string .
+
+kantu:destino_Puno a kantu:Destino ;
+    kantu:nombreDestino "Puno"^^xsd:string .
+
+kantu:paquete_PK-002 a kantu:Paquete ;
+    kantu:codigo "PK-002"^^xsd:string ;
+    kantu:cuposProximaSalida 2 ;
+    kantu:dias 5 ;
+    kantu:nombre "Valle Sagrado y Machu Picchu 5D/4N"^^xsd:string ;
+    kantu:precioPEN 3190 ;
+    kantu:tieneDestino kantu:destino_Cusco ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:paquete_PK-006 a kantu:Paquete ;
+    kantu:codigo "PK-006"^^xsd:string ;
+    kantu:cuposProximaSalida 4 ;
+    kantu:dias 2 ;
+    kantu:nombre "Arequipa colonial 2D/1N"^^xsd:string ;
+    kantu:precioPEN 690 ;
+    kantu:tieneDestino kantu:destino_Arequipa ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:destino_Ica a kantu:Destino ;
+    kantu:nombreDestino "Ica"^^xsd:string .
+
+kantu:paquete_PK-008 a kantu:Paquete ;
+    kantu:codigo "PK-008"^^xsd:string ;
+    kantu:cuposProximaSalida 3 ;
+    kantu:dias 1 ;
+    kantu:nombre "Islas Uros y Taquile full day"^^xsd:string ;
+    kantu:precioPEN 240 ;
+    kantu:tieneDestino kantu:destino_Puno ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:paquete_PK-010 a kantu:Paquete ;
+    kantu:codigo "PK-010"^^xsd:string ;
+    kantu:cuposProximaSalida 2 ;
+    kantu:dias 2 ;
+    kantu:nombre "Huacachina y viñedos 2D/1N"^^xsd:string ;
+    kantu:precioPEN 640 ;
+    kantu:tieneDestino kantu:destino_Ica ;
+    kantu:tipo "Aventura"^^xsd:string .
+
+kantu:paquete_PK-011 a kantu:Paquete ;
+    kantu:codigo "PK-011"^^xsd:string ;
+    kantu:cuposProximaSalida 20 ;
+    kantu:dias 1 ;
+    kantu:nombre "Líneas de Nazca sobrevuelo"^^xsd:string ;
+    kantu:precioPEN 820 ;
+    kantu:tieneDestino kantu:destino_Ica ;
+    kantu:tipo "Aventura"^^xsd:string .
+
+kantu:destino_Cusco a kantu:Destino ;
+    kantu:nombreDestino "Cusco"^^xsd:string .
+
+kantu:paquete_PK-003 a kantu:Paquete ;
+    kantu:codigo "PK-003"^^xsd:string ;
+    kantu:cuposProximaSalida 0 ;
+    kantu:dias 1 ;
+    kantu:nombre "Montaña de Colores full day"^^xsd:string ;
+    kantu:precioPEN 290 ;
+    kantu:tieneDestino kantu:destino_Cusco ;
+    kantu:tipo "Aventura"^^xsd:string .
+
+kantu:paquete_PK-007 a kantu:Paquete ;
+    kantu:codigo "PK-007"^^xsd:string ;
+    kantu:cuposProximaSalida 4 ;
+    kantu:dias 3 ;
+    kantu:nombre "Puno y Lago Titicaca 3D/2N"^^xsd:string ;
+    kantu:precioPEN 1150 ;
+    kantu:tieneDestino kantu:destino_Puno ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:paquete_PK-009 a kantu:Paquete ;
+    kantu:codigo "PK-009"^^xsd:string ;
+    kantu:cuposProximaSalida 25 ;
+    kantu:dias 2 ;
+    kantu:nombre "Paracas e Islas Ballestas 2D/1N"^^xsd:string ;
+    kantu:precioPEN 590 ;
+    kantu:tieneDestino kantu:destino_Ica ;
+    kantu:tipo "Naturaleza"^^xsd:string .
+
+kantu:paquete_PK-022 a kantu:Paquete ;
+    kantu:codigo "PK-022"^^xsd:string ;
+    kantu:cuposProximaSalida 15 ;
+    kantu:dias 3 ;
+    kantu:nombre "Oxapampa y Pozuzo 3D/2N"^^xsd:string ;
+    kantu:precioPEN 890 ;
+    kantu:tieneDestino kantu:destino_Pasco ;
+    kantu:tipo "Naturaleza"^^xsd:string .
+
+kantu:paquete_PK-013 a kantu:Paquete ;
+    kantu:codigo "PK-013"^^xsd:string ;
+    kantu:cuposProximaSalida 15 ;
+    kantu:dias 5 ;
+    kantu:nombre "Reserva Pacaya Samiria 5D/4N"^^xsd:string ;
+    kantu:precioPEN 3390 ;
+    kantu:tieneDestino kantu:destino_Loreto ;
+    kantu:tipo "Naturaleza"^^xsd:string .
+
+kantu:paquete_PK-015 a kantu:Paquete ;
+    kantu:codigo "PK-015"^^xsd:string ;
+    kantu:cuposProximaSalida 18 ;
+    kantu:dias 3 ;
+    kantu:nombre "Huaraz y Laguna 69 3D/2N"^^xsd:string ;
+    kantu:precioPEN 980 ;
+    kantu:tieneDestino kantu:destino_Ancash ;
+    kantu:tipo "Aventura"^^xsd:string .
+
+kantu:paquete_PK-020 a kantu:Paquete ;
+    kantu:codigo "PK-020"^^xsd:string ;
+    kantu:cuposProximaSalida 4 ;
+    kantu:dias 1 ;
+    kantu:nombre "Lima gastronómica full day"^^xsd:string ;
+    kantu:precioPEN 350 ;
+    kantu:tieneDestino kantu:destino_Lima ;
+    kantu:tipo "Gastronomía"^^xsd:string .
+
+kantu:paquete_PK-021 a kantu:Paquete ;
+    kantu:codigo "PK-021"^^xsd:string ;
+    kantu:cuposProximaSalida 4 ;
+    kantu:dias 1 ;
+    kantu:nombre "Lima colonial y Barranco"^^xsd:string ;
+    kantu:precioPEN 220 ;
+    kantu:tieneDestino kantu:destino_Lima ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:paquete_PK-012 a kantu:Paquete ;
+    kantu:codigo "PK-012"^^xsd:string ;
+    kantu:cuposProximaSalida 25 ;
+    kantu:dias 4 ;
+    kantu:nombre "Iquitos y Amazonía 4D/3N"^^xsd:string ;
+    kantu:precioPEN 2290 ;
+    kantu:tieneDestino kantu:destino_Loreto ;
+    kantu:tipo "Naturaleza"^^xsd:string .
+
+kantu:paquete_PK-016 a kantu:Paquete ;
+    kantu:codigo "PK-016"^^xsd:string ;
+    kantu:cuposProximaSalida 10 ;
+    kantu:dias 1 ;
+    kantu:nombre "Nevado Pastoruri full day"^^xsd:string ;
+    kantu:precioPEN 180 ;
+    kantu:tieneDestino kantu:destino_Ancash ;
+    kantu:tipo "Aventura"^^xsd:string .
+
+kantu:paquete_PK-005 a kantu:Paquete ;
+    kantu:codigo "PK-005"^^xsd:string ;
+    kantu:cuposProximaSalida 6 ;
+    kantu:dias 3 ;
+    kantu:nombre "Arequipa y Cañón del Colca 3D/2N"^^xsd:string ;
+    kantu:precioPEN 1290 ;
+    kantu:tieneDestino kantu:destino_Arequipa ;
+    kantu:tipo "Naturaleza"^^xsd:string .
+
+kantu:paquete_PK-019 a kantu:Paquete ;
+    kantu:codigo "PK-019"^^xsd:string ;
+    kantu:cuposProximaSalida 2 ;
+    kantu:dias 4 ;
+    kantu:nombre "Chachapoyas y Kuélap 4D/3N"^^xsd:string ;
+    kantu:precioPEN 1990 ;
+    kantu:tieneDestino kantu:destino_Amazonas ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:paquete_PK-023 a kantu:Paquete ;
+    kantu:codigo "PK-023"^^xsd:string ;
+    kantu:cuposProximaSalida 18 ;
+    kantu:dias 3 ;
+    kantu:nombre "Ayacucho Semana Santa 3D/2N"^^xsd:string ;
+    kantu:precioPEN 1090 ;
+    kantu:tieneDestino kantu:destino_Ayacucho ;
+    kantu:tipo "Cultural"^^xsd:string .
+
+kantu:paquete_PK-018 a kantu:Paquete ;
+    kantu:codigo "PK-018"^^xsd:string ;
+    kantu:cuposProximaSalida 0 ;
+    kantu:dias 4 ;
+    kantu:nombre "Máncora playa 4D/3N"^^xsd:string ;
+    kantu:precioPEN 1590 ;
+    kantu:tieneDestino kantu:destino_Piura ;
+    kantu:tipo "Playa"^^xsd:string .
+
+kantu:paquete_PK-014 a kantu:Paquete ;
+    kantu:codigo "PK-014"^^xsd:string ;
+    kantu:cuposProximaSalida 2 ;
+    kantu:dias 3 ;
+    kantu:nombre "Tambopata ecolodge 3D/2N"^^xsd:string ;
+    kantu:precioPEN 1890 ;
+    kantu:tieneDestino kantu:destino_Madre_de_Dios ;
+    kantu:tipo "Naturaleza"^^xsd:string .
+
+kantu:paquete_PK-017 a kantu:Paquete ;
+    kantu:codigo "PK-017"^^xsd:string ;
+    kantu:cuposProximaSalida 0 ;
+    kantu:dias 2 ;
+    kantu:nombre "Trujillo y Chan Chan 2D/1N"^^xsd:string ;
+    kantu:precioPEN 720 ;
+    kantu:tieneDestino kantu:destino_La_Libertad ;
+    kantu:tipo "Cultural"^^xsd:string .
+

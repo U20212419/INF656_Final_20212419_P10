@@ -1,0 +1,25 @@
+codigo,nombre,destino,tipo,dias,precio_por_persona_PEN,cupos_proxima_salida
+PK-001,Cusco y Machu Picchu 4D/3N,Cusco,Cultural,4,2450,20
+PK-002,Valle Sagrado y Machu Picchu 5D/4N,Cusco,Cultural,5,3190,2
+PK-003,Montaña de Colores full day,Cusco,Aventura,1,290,0
+PK-004,Camino Inca clásico 4D/3N,Cusco,Aventura,4,3650,25
+PK-005,Arequipa y Cañón del Colca 3D/2N,Arequipa,Naturaleza,3,1290,6
+PK-006,Arequipa colonial 2D/1N,Arequipa,Cultural,2,690,4
+PK-007,Puno y Lago Titicaca 3D/2N,Puno,Cultural,3,1150,4
+PK-008,Islas Uros y Taquile full day,Puno,Cultural,1,240,3
+PK-009,Paracas e Islas Ballestas 2D/1N,Ica,Naturaleza,2,590,25
+PK-010,Huacachina y viñedos 2D/1N,Ica,Aventura,2,640,2
+PK-011,Líneas de Nazca sobrevuelo,Ica,Aventura,1,820,20
+PK-012,Iquitos y Amazonía 4D/3N,Loreto,Naturaleza,4,2290,25
+PK-013,Reserva Pacaya Samiria 5D/4N,Loreto,Naturaleza,5,3390,15
+PK-014,Tambopata ecolodge 3D/2N,Madre de Dios,Naturaleza,3,1890,2
+PK-015,Huaraz y Laguna 69 3D/2N,Áncash,Aventura,3,980,18
+PK-016,Nevado Pastoruri full day,Áncash,Aventura,1,180,10
+PK-017,Trujillo y Chan Chan 2D/1N,La Libertad,Cultural,2,720,0
+PK-018,Máncora playa 4D/3N,Piura,Playa,4,1590,0
+PK-019,Chachapoyas y Kuélap 4D/3N,Amazonas,Cultural,4,1990,2
+PK-020,Lima gastronómica full day,Lima,Gastronomía,1,350,4
+PK-021,Lima colonial y Barranco,Lima,Cultural,1,220,4
+PK-022,Oxapampa y Pozuzo 3D/2N,Pasco,Naturaleza,3,890,15
+PK-023,Ayacucho Semana Santa 3D/2N,Ayacucho,Cultural,3,1090,18
+PK-024,Gran Ruta del Sur 10D/9N,Cusco,Cultural,10,6890,0
